@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-17T21:01:41.022Z",
+  "exportedAt": "2026-12-17T21:02:15.036Z",
   "source": "RB TRADER PRO",
   "formatVersion": 2,
   "total": 263,
@@ -105,7 +105,12 @@
       "movementKey": "SELL-STRUCT-0.00-0.00",
       "status": "ALERTA",
       "time": "2026-12-17T21:00:00.000Z",
-      "reentryCount": 0
+      "reentryCount": 0,
+      "beAlerted": true,
+      "beTriggeredAt": "2026-12-17T21:01:00.000Z",
+      "beTriggerPrice": 3703.079,
+      "beAlertMessage": "Zona BE atingida — considerar mover SL para a entrada; trade continua aberta.",
+      "bePushSent": false
     },
     {
       "type": "BUY",
