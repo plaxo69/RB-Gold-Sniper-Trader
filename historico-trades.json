@@ -1,9 +1,112 @@
 {
-  "exportedAt": "2026-11-25T19:52:22.799Z",
+  "exportedAt": "2026-12-17T21:01:41.022Z",
   "source": "RB TRADER PRO",
   "formatVersion": 2,
-  "total": 262,
+  "total": 263,
   "trades": [
+    {
+      "type": "SELL",
+      "source": "IA",
+      "signalKind": "IA",
+      "signalTimestamp": "2026-12-17T21:00:00.000Z",
+      "price": 3704.762,
+      "tp": 3701.429340635513,
+      "sl": 3706.9837729096585,
+      "rr": 1.5,
+      "rr1": 1.5,
+      "atr": 1.6251527310566571,
+      "rsi": 38.33839966262778,
+      "trend1": "BAIXA",
+      "trend5": "BAIXA",
+      "trend15": "NEUTRO",
+      "confidence": 57,
+      "score": 64,
+      "reasons": [
+        "2 de 3 timeframes M1/M5/M15 alinhados",
+        "momentum SELL + EMA9/EMA21"
+      ],
+      "setupState": "IA_OPORTUNIDADE",
+      "ai": {
+        "mode": "OPORTUNIDADE IA",
+        "score": 64,
+        "pWin": 57,
+        "samples": 229,
+        "recommendation": "FAVORÁVEL",
+        "opinion": "A IA detetou uma oportunidade Sniper forte, mesmo sem alinhamento completo dos filtros M1/M5/M15.",
+        "reasons": [
+          "2 de 3 timeframes M1/M5/M15 alinhados",
+          "momentum SELL + EMA9/EMA21"
+        ],
+        "source": "IA"
+      },
+      "aiOpportunity": true,
+      "aiModelVersion": "RB-TRADER-PRO-HYBRID-v6",
+      "signalKey": "SELL-2026-12-17T21:00:00.000Z",
+      "key": "SELL-2026-12-17T21:00:00.000Z",
+      "indicatorSnapshot": {
+        "capturedAt": "2026-12-17T21:01:17.571Z",
+        "signalTimestamp": "2026-12-17T21:00:00.000Z",
+        "entryPrice": 3704.762,
+        "timeframes": {
+          "M1": "BAIXA",
+          "M5": "BAIXA",
+          "M15": "NEUTRO",
+          "H1": null
+        },
+        "indicators": {
+          "rsi": 38.33839966262778,
+          "formingRsi": null,
+          "atr": 1.6251527310566571,
+          "ema9": null,
+          "ema20": null,
+          "ema21": null,
+          "ema50": null,
+          "ema200": null,
+          "adx14": null,
+          "volume": null,
+          "volumeSma20": null,
+          "volumeRatio": null,
+          "support": null,
+          "resistance": null
+        },
+        "filters": {},
+        "scores": {
+          "confidence": 57,
+          "buy": null,
+          "sell": null,
+          "score": 64
+        },
+        "setup": {
+          "type": "SELL",
+          "source": "IA",
+          "reasons": [
+            "2 de 3 timeframes M1/M5/M15 alinhados",
+            "momentum SELL + EMA9/EMA21"
+          ],
+          "rejectionReasons": [],
+          "tactical": null
+        },
+        "ai": {
+          "mode": "OPORTUNIDADE IA",
+          "score": 64,
+          "pWin": 57,
+          "samples": 229,
+          "recommendation": "FAVORÁVEL",
+          "opinion": "A IA detetou uma oportunidade Sniper forte, mesmo sem alinhamento completo dos filtros M1/M5/M15.",
+          "reasons": [
+            "2 de 3 timeframes M1/M5/M15 alinhados",
+            "momentum SELL + EMA9/EMA21"
+          ],
+          "source": "IA"
+        },
+        "aiOpportunity": true
+      },
+      "indicatorSnapshotVersion": 1,
+      "movementKey": "SELL-STRUCT-0.00-0.00",
+      "status": "ALERTA",
+      "time": "2026-12-17T21:00:00.000Z",
+      "reentryCount": 0
+    },
     {
       "type": "BUY",
       "source": "IA",
