@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-21T02:57:40.946Z",
+  "exportedAt": "2026-12-21T02:58:21.254Z",
   "source": "RB TRADER PRO",
   "formatVersion": 2,
   "total": 264,
@@ -103,11 +103,13 @@
       },
       "indicatorSnapshotVersion": 1,
       "movementKey": "SELL-STRUCT-0.00-0.00",
-      "status": "ALERTA",
+      "status": "LOSS",
       "time": "2026-12-21T02:55:00.000Z",
       "reentryCount": 1,
       "beAlerted": false,
-      "bePushSent": false
+      "bePushSent": false,
+      "resolvedAt": "2026-12-21T02:57:00.000Z",
+      "outcomeReason": "SL atingido"
     },
     {
       "type": "SELL",
